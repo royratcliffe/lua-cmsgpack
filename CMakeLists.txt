@@ -4,6 +4,6 @@ include_directories(C:/ProgramData/chocolatey/lib/luarocks/luarocks-2.4.4-win32/
 add_compile_definitions(LUA_BUILD_AS_DLL LUA_LIB)
 add_library(lua-cmsgpack MODULE lua_cmsgpack.c)
 add_library(lua SHARED IMPORTED GLOBAL)
-set_target_properties(lua PROPERTIES IMPORTED_IMPLIB C:/ProgramData/lua/lib/lua.lib)
+set_target_properties(lua PROPERTIES IMPORTED_IMPLIB C:/lua/lib/lua.lib)
 target_link_libraries(lua-cmsgpack lua)
 install(TARGETS lua-cmsgpack DESTINATION lib)
