@@ -9,7 +9,7 @@
 
 #define LUACMSGPACK_NAME "cmsgpack"
 #define LUACMSGPACK_SAFE_NAME "cmsgpack_safe"
-#define LUACMSGPACK_VERSION "lua-cmsgpack 0.4.0"
+#define LUACMSGPACK_VERSION "lua-cmsgpack 0.4.1"
 #define LUACMSGPACK_COPYRIGHT "Copyright (C) 2012, Salvatore Sanfilippo"
 #define LUACMSGPACK_DESCRIPTION "MessagePack C implementation for Lua"
 
