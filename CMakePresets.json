@@ -1,0 +1,14 @@
+{
+  "version": 6,
+  "configurePresets": [
+    {
+      "name": "lua",
+      "displayName": "Lua installation",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/lua",
+      "cacheVariables": {
+        "CMAKE_INSTALL_PREFIX": "C:/lua"
+      }
+    }
+  ]
+}
